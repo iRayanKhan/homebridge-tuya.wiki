@@ -1,0 +1,2 @@
+This list is a W.I.P. This list is intended to list every type of device that works and the config used with it.
+If you want to contribute to this list, make a new issue with your config, device type, and link to the device and I will add it here.
