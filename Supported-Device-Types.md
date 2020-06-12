@@ -1,4 +1,5 @@
 This is the current list of supported devices type that work with this plugin.
+If you are looking for verified configurations for your specific device, please refer to Supported Devices.
 
 
 
