@@ -1,3 +1,3 @@
 Welcome to the homebridge-tuya wiki!
 
-This Wiki is currently under development. 
+Check the pages on the right for more info regarding your devices.
