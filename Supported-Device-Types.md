@@ -312,7 +312,7 @@ These are switches allow turning on and off, and dimming.
     /* Override the default datapoint identifier for brightness */
     "dpBrightness": 2
 
-    /* Override the default datapoint identifier for scaleBrightness. Common values are 100 or 1000 */
+    /* Override the default datapoint identifier for scaleBrightness. Common values are 255 or 1000 */
     "scaleBrightness": 1000
 
 }
