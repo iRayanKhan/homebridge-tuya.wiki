@@ -54,10 +54,17 @@ Config:
 
 ## Configs:
 
+## Outlets:
+Treatlife Smart Plug
+
+## Simple Dimmers:
+Treatlife Dimmable Smart Plug for Lamps
+
+## Tunable White Lights:
+Treatlife Smart Tunable White Bulb
 
 ## RGBTW Lights:
-
 https://github.com/iRayanKhan/homebridge-tuya/issues/230 
 
-
-
+## Ceiling Fan Controllers:
+Aubric Smart WiFi Fan Switch
