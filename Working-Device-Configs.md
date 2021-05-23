@@ -58,7 +58,7 @@ Config:
 [Treatlife Smart Plug](https://github.com/iRayanKhan/homebridge-tuya/wiki/Working-Device-Configs:-Treatlife-Smart-Plug)
 
 ## Simple Dimmers:
-Treatlife Dimmable Smart Plug for Lamps
+[Treatlife Dimmable Smart Plug for Lamps](https://github.com/iRayanKhan/homebridge-tuya/wiki/Working-Device-Configs:-Treatlife-Dimmable-Smart-Plug-for-Lamps)
 
 ## Tunable White Lights:
 Treatlife Smart Tunable White Bulb
