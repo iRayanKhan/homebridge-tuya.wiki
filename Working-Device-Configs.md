@@ -55,7 +55,7 @@ Config:
 ## Configs:
 
 ## Outlets:
-Treatlife Smart Plug
+[Treatlife Smart Plug](https://github.com/iRayanKhan/homebridge-tuya/wiki/Working-Device-Configs:-Treatlife-Smart-Plug)
 
 ## Simple Dimmers:
 Treatlife Dimmable Smart Plug for Lamps
