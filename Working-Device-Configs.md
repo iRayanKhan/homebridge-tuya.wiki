@@ -67,4 +67,4 @@ Treatlife Smart Tunable White Bulb
 https://github.com/iRayanKhan/homebridge-tuya/issues/230 
 
 ## Ceiling Fan Controllers:
-Aubric Smart WiFi Fan Switch
+[Aubric Smart WiFi Fan Switch](https://github.com/iRayanKhan/homebridge-tuya/wiki/Working-Device-Configs:-Aubric-Smart-WiFi-Fan-Switch)
