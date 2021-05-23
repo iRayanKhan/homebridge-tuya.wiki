@@ -6,7 +6,7 @@ Plugin Version: ```2.0.1```
 
 Link to buy: [Amazon](https://www.amazon.com/gp/product/B07Z948VY4)
 
-Working/non-working capabilities: Fully working
+Working/non-working capabilities: Fan and light control fully working. Countdown timer and enabling / disabling beep when settings are changed is not supported.
 
 Config: 
 
