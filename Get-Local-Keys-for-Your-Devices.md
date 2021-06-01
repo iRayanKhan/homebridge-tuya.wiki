@@ -1,6 +1,6 @@
 To get the local keys for your devices, you'll need an account on Tuya's IoT site. Don't be overwhelmed, there's a lot on that site but it's pretty easy to get what you need out of it. The free trial will give you enough access to the Tuya API to get the information you need, on up to 50 devices.
 
-## 1 - Smart Life App
+## 1 - Tuya Smart App
 As a prerequisite, add all of your devices to the Tuya Smart app
 
 ## 2 - Sign up for an IoT account
