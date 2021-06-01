@@ -3,7 +3,7 @@ To get the local keys for your devices, you'll need an account on Tuya's IoT sit
 ## 1 - Smart Life App
 As a prerequisite, add all of your devices to the Tuya Smart app
 
-## 2 - Sign up for an account
+## 2 - Sign up for an IoT account
 * Go to https://iot.tuya.com and click Sign Up
 ![signup](https://user-images.githubusercontent.com/82495132/120384295-d2c95100-c2da-11eb-930d-75eaad628f4f.png)
 * Fill in your information
