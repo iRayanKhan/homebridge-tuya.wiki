@@ -31,7 +31,7 @@ As a prerequisite, add all of your devices to the Tuya Smart app
 * Click Authorize for the recommended APIs
 ![authorize](https://user-images.githubusercontent.com/82495132/120384846-87637280-c2db-11eb-8a3c-b2fd256f68d5.png)
 
-## 5 - Link your devices to your Tuya app account
+## 5 - Link devices registered in Tuya app to the IoT site
 * From your project, click the link devices tab, then Link devices by App Account, then Add App Account
 ![addappaccount](https://user-images.githubusercontent.com/82495132/120385095-d7dad000-c2db-11eb-9e4c-595af4502154.png)
 * In the Tuya Smart app, click me at the bottom, then the scan button, then scan your QR code
