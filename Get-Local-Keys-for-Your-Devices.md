@@ -26,7 +26,7 @@ As a prerequisite, add all of your devices to the Tuya Smart app
 * In the Tuya IoT Platform tab, click Subscribed to be taken back to Cloud -> Projects
 * Click create
 ![create](https://user-images.githubusercontent.com/82495132/120384789-7a468380-c2db-11eb-9770-8bdd41d65a3a.png)
-* Make sure you pick smart home PAAS and the correct region, this affects whether you will be able to access your devices in the following steps
+* Make sure you pick smart home PAAS and the correct region, this affects whether you will be able to access your devices in the following steps. Click create
 ![createproject](https://user-images.githubusercontent.com/82495132/120386067-04431c00-c2dd-11eb-93ff-27371397e1e2.png)
 * Click Authorize for the recommended APIs
 ![authorize](https://user-images.githubusercontent.com/82495132/120384846-87637280-c2db-11eb-8a3c-b2fd256f68d5.png)
