@@ -21,6 +21,7 @@ If you are looking for verified configurations for your specific device, please 
 |Simple Blinds|`SimpleBlinds`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds <small>([instructions](#simple-blinds))</small>|
 |Simple Blinds2|`SimpleBlinds2`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds(Use if simple Blinds (1) doesn't work for you. <small>([instructions](#simple-blinds))</small>|
 |Smart Plug w/ White and Color Lights|`RGBTWOutlet`<sup>[12](#outlets-with-white-and-color-lights)</sup>|Smart plugs that have controllable RGBTW LEDs <small>([instructions](#outlets-with-white-and-color-lights))</small>|
+|Smart Fan Regulator|`SimpleFanAccessory`<sup>[more](#outlets-with-white-and-color-lights)</sup>|Smart Fan Regulators that have controllable Speeds <small>([instructions](#outlets-with-white-and-color-lights))</small>|
 
 
 
