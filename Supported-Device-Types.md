@@ -21,7 +21,7 @@ If you are looking for verified configurations for your specific device, please 
 |Simple Blinds|`SimpleBlinds`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds <small>([instructions](#simple-blinds))</small>|
 |Simple Blinds2|`SimpleBlinds2`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds(Use if simple Blinds (1) doesn't work for you. <small>([instructions](#simple-blinds))</small>|
 |Smart Plug w/ White and Color Lights|`RGBTWOutlet`<sup>[12](#outlets-with-white-and-color-lights)</sup>|Smart plugs that have controllable RGBTW LEDs <small>([instructions](#outlets-with-white-and-color-lights))</small>|
-|Smart Fan Regulator|`SimpleFanAccessory`<sup>[more](#outlets-with-white-and-color-lights)</sup>|Smart Fan Regulators that have controllable Speeds <small>([instructions](#outlets-with-white-and-color-lights))</small>|
+|Smart Fan Regulator|`SimpleFanAccessory`<sup>[more](#smart-fan-regulators-and-accessories)</sup>|Smart Fan Regulators that have controllable Speeds <small>([instructions](#smart-fan-regulators-and-accessories))</small>|
 
 
 
@@ -485,3 +485,27 @@ It is common for `HEXHSB` devices to use white color temperature and brightness 
 }
 ```
 
+### Smart Fan Regulators and Accessories
+These are accessories that may act as a regulator switch or an inbuilt regulator to your ceiling fan. Most common options available on these devices are an on/off switch and speed controls generally controlled through two buttons one speed at a time in each direction, up and down. 
+
+There are two kinds of regulator devices: (1) the most common ones use 3 speed controls, and (2) others use 5 speed controls which are found compatible with most fan regulators in India, Australia, and the UK.
+  
+
+```json5
+{
+    "name": "My Fan",
+    "type": "Fan",
+    "manufacturer": "HomeMate",
+    "model": "HomeMate 5-Speed Smart Touch-Controlled Fan Regulator",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+
+
+    /* Override the default datapoint identifier of activity */
+    "dpActive": "1",
+
+    /* Override the default datapoint identifier of rotation speed */
+    "dpRotationSpeed": "2"
+
+}
+```
