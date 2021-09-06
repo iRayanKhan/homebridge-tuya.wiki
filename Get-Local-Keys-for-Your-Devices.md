@@ -1,7 +1,5 @@
 To get the local keys for your devices, you'll need an account on Tuya's IoT site. Don't be overwhelmed, there's a lot on that site but it's pretty easy to get what you need out of it. The free trial will give you enough access to the Tuya API to get the information you need, on up to 50 devices.
 
-## Video Tutorial - [YouTube](https://youtu.be/FpY-xsY-pZ8)
-
 ## 1 - Tuya Smart App
 As a prerequisite, add all of your devices to the Tuya Smart app
 
@@ -49,3 +47,6 @@ As a prerequisite, add all of your devices to the Tuya Smart app
 * Go to Get device details, enter the device ID for your device, and click Submit Request
 * Your local ID will be in the information in the response section
 ![localkey](https://user-images.githubusercontent.com/82495132/120385551-6a7b6f00-c2dc-11eb-9421-0276c5c1dbf3.png)
+
+## 7 - Video Tutorial
+* [YouTube](https://youtu.be/FpY-xsY-pZ8)
