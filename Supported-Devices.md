@@ -7,27 +7,45 @@ This list will always be evolving. My goal is to document as many device configu
 * Device config:
 ```json
 {
-				"name": "bulbName",
-				"type": "RGBTWLight",
-				"manufacturer": "Rayan Khan",
-				"model": "Candle Bulb Slatt",
-				"id": "REDACTED",
-				"key": "REDACTED",
-				"ip": "10.0.0.40",
-				"dpPower": "20",
-				"dpMode": "21",
-				"dpBrightness": "22",
-				"dpColorTemperature": "23",
-				"dpColor": "24",
-				"maxWhiteColor": "221",
-				"colorFunction": "HSB",
-				"minBrightness": 10,
-				"scaleBrightness": 1000,
-				"scaleWhiteColor": 1000
-			}
-
+  "name": "bulbName",
+  "type": "RGBTWLight",
+  "manufacturer": "Rayan Khan",
+  "model": "Candle Bulb Slatt",
+  "id": "REDACTED",
+  "key": "REDACTED",
+  "ip": "10.0.0.40",
+  "dpPower": "20",
+  "dpMode": "21",
+  "dpBrightness": "22",
+  "dpColorTemperature": "23",
+  "dpColor": "24",
+  "maxWhiteColor": "221",
+  "colorFunction": "HSB",
+  "minBrightness": 10,
+  "scaleBrightness": 1000,
+  "scaleWhiteColor": 1000
+}
 ```
+## Bulb, Colored, Dimmable -- Smart Led Mood Light
 
+* Purchase Link: [Action (France)](https://www.action.com/fr-fr/p/dummy-3004154/)
+* Device config:
+```json
+{
+  "type": "RGBTWLight",
+  "name": "Bureau",
+  "id": "######",
+  "key": "######",
+  "manufacturer": "LSC",
+  "model": "Smart Led Mood Light",
+  "dpPower": 20,
+  "dpMode": 21,
+  "dpBrightness": 22,
+  "dpColorTemperature": 23,
+  "dpColor": 24,
+  "colorFunction": "HSB"
+}
+```
 ## Next Device
 
 
