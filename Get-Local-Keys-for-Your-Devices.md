@@ -47,6 +47,6 @@ As a prerequisite, add all of your devices to the Tuya Smart app
 * Go to Get device details, enter the device ID for your device, and click Submit Request
 * Your local ID will be in the information in the response section
 ![localkey](https://user-images.githubusercontent.com/82495132/120385551-6a7b6f00-c2dc-11eb-9421-0276c5c1dbf3.png)
-
+* Tuya web interface change: go to General Device Management --> General Devices Management --> Get Device Information to get your key.
 ## 7 - Video Tutorial
 * [YouTube](https://youtu.be/FpY-xsY-pZ8)
