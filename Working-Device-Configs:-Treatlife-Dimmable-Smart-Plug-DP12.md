@@ -1,14 +1,22 @@
-                {
-                    "type": "SimpleDimmer",
-                    "name": "Lan Patio",
-                    "id": "ab123c45cde6fgh789",
-                    "key": "111a22b3333cd444",
-                    "manufacturer": "TreatLife",
-                    "model": "DP12",
-                    "dpPower": 1,
-                    "dpBrightness": 3,
-                    "scaleBrightness": 1000
-                }
+Device Name: Treatlife Dimmable Smart Plug for Lamps
 
-Controls Plug 1,
-Can turn on and off, and set the dimmer.
+Device Type: SimpleDimmer
+
+Plugin Version: 2.0.1
+
+Link to buy: [Amazon](https://www.amazon.com/Version-Treatlife-Individual-Control-Compatible/dp/B098DX5T92/ref=sr_1_1_sspa?crid=13J76MIVO3TS5&keywords=Treatlife+Smart+Dimmer+Plug&qid=1644282647&s=industrial&sprefix=treatlife+smart+dimmer+plug%2Cindustrial%2C246&sr=1-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUE3SEZKM1laUE1aNjMmZW5jcnlwdGVkSWQ9QTAyODE4NjQxU0wxMzZZU0pQOE5aJmVuY3J5cHRlZEFkSWQ9QTAzMTQ3ODFDQTFNQ05aR0JXRVQmd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl)
+
+Works for plug 1. Can't figure out how to get Plug 2 set up yet.
+
+Config:
+            {
+                "type": "SimpleDimmer",
+                "name": "TreatLife Dimmer",
+                "id": "ab123c45cde6fgh789",
+                "key": "111a22b3333cd444",
+                "manufacturer": "TreatLife",
+                "model": "DP12",
+                "dpPower": 1,
+                "dpBrightness": 3,
+                "scaleBrightness": 1000
+            }
