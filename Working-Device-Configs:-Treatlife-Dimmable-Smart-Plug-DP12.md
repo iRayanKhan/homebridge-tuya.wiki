@@ -1,4 +1,5 @@
 Device Name: Treatlife Dimmable Smart Plug DP12
+
 Device Type: SimpleDimmer
 
 Plugin Version: 2.0.1
