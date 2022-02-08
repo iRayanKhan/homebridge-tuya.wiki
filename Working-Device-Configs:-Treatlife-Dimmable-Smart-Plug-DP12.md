@@ -9,7 +9,9 @@ Link to buy: [Amazon](https://www.amazon.com/Version-Treatlife-Individual-Contro
 Works for plug 1. Can't figure out how to get Plug 2 set up yet.
 
 Config:
-            {
+```json
+
+             {
                 "type": "SimpleDimmer",
                 "name": "TreatLife Dimmer",
                 "id": "ab123c45cde6fgh789",
@@ -20,3 +22,5 @@ Config:
                 "dpBrightness": 3,
                 "scaleBrightness": 1000
             }
+
+```
