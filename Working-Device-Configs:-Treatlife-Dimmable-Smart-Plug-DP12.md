@@ -19,8 +19,60 @@ Config:
                 "manufacturer": "TreatLife",
                 "model": "DP12",
                 "dpPower": 1,
-                "dpBrightness": 3,
+                "dpBrightness": 2,
                 "scaleBrightness": 1000
             }
+
+```
+
+Here are the status codes from Tuya:
+
+```json
+      "status": [
+        {
+          "code": "switch_led_1",
+          "value": true
+        },
+        {
+          "code": "bright_value_1",
+          "value": 528
+        },
+        {
+          "code": "brightness_min_1",
+          "value": 528
+        },
+        {
+          "code": "led_type_1",
+          "value": "led"
+        },
+        {
+          "code": "countdown_1",
+          "value": 0
+        },
+        {
+          "code": "switch_led_2",
+          "value": false
+        },
+        {
+          "code": "bright_value_2",
+          "value": 183
+        },
+        {
+          "code": "brightness_min_2",
+          "value": 183
+        },
+        {
+          "code": "led_type_2",
+          "value": "led"
+        },
+        {
+          "code": "countdown_2",
+          "value": 0
+        },
+        {
+          "code": "light_mode",
+          "value": "relay"
+        }
+      ],
 
 ```
