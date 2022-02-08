@@ -11,7 +11,7 @@ Config:
 
              {
                     "type": "RGBTWLight",
-                    "name": "LAN Color",
+                    "name": "Merkury Color",
                     "id": "ab123c45cde6fgh789",
                     "key": "111a22b3333cd444",
                     "manufacturer": "Merkury BW904 Smart Bulb",
