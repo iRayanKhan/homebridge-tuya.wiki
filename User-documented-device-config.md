@@ -1,27 +1,5 @@
 Below is a list of configurations for devices by users of the plugin. Please follow the example template below, and include a link to the device. 
 
-Jump to device type:
-
-* Air Conditioner
-* Air Purifier
-* Convector
-* Dehumidifer
-* Dimmer
-* Fan
-* Fan v2
-* Garage
-* Heater
-* Lights:
-   - RGBTWL
-   - RGBW
-   - RGB
-   
-
-* Oil Diffuser
-* Outlet
-* Switch
-
-
 
 # Air Conditioner:
 
@@ -63,21 +41,21 @@ Jump to device type:
 ## RGBTW Light (Red, Green, Blue, Tunable White Light)
 
 
-### Device Name: e16 ChangM Bulb
+**ChangM e16 Chandelier Bulb** 
 
-Device Type: ```RGBTWLight```
+Tested plugin version(s): ```(1.4.0 -> 2.0.1)```
 
-Tested Plugin Version(s): ```(1.4.0 -> 2.0.1)
+Tested by: [@iRayanKhan](https://Github.com/iRayanKhan)
 
-Link to buy: x
+Link to buy: Amazon (removed)
 
-Working Capabilities:
+
+Capabilities:
 - [X] - Adaptive Lighting
 - [X] - Brightness
 - [X] - Color
 
 Config: 
-
 ```json
 
                 {
@@ -97,6 +75,10 @@ Config:
 
 ```
 
+Schema/DP's:
+```
+```
+
 
 
 # Oil Diffuser
@@ -104,6 +86,36 @@ Config:
 
 
 # Outlet
+
+**Treatlife Smart Plug**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@benwtf](https://www.github.com/benwtf)
+
+Link to buy: [Amazon](https://www.amazon.com/Treatlife-Programmable-Outlet-Compatible-Assistant/dp/B088PNCJFQ/ref=sr_1_1_sspa)
+
+Capabilities:
+- [X] On/Off
+- [ ] Timers (Must be controlled from Tuya app)
+
+Config: 
+```json
+
+            {
+                "type": "Outlet",
+                "name": "Subwoofer",
+                "id": "xxx",
+                "key": "xxx",
+                "manufacturer": "Treatlife",
+                "model": "Smart WiFi Plug"
+            }
+
+```
+
+Schema/DP's:
+```
+```
 
 
 
