@@ -72,9 +72,9 @@ Plugin Version: ```1.4.0```
 Link to buy: x
 
 Working Capabilities:
-[*] - Color
-[*] - Brightness
-[*] - Adaptive Lighting
+[X] - Color
+[X] - Brightness
+[X] - Adaptive Lighting
 
 Config: 
 
