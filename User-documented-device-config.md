@@ -38,6 +38,44 @@ Below is a list of configurations for devices by users of the plugin. Please fol
 ## TW Light (Tunable White Light)
 
 
+**Treatlife Smart Tunable White Bulb**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@benwtf](https://www.github.com/benwtf)
+
+Link to buy: [Amazon](https://www.amazon.com/gp/product/B08J3X9XQ3)
+
+Capabilities: 
+- [X] - Adaptive Lighting
+- [X] - Brightness
+- [X] - Color Temperature 
+- [ ] - Timer (Use Tuya app)
+
+Config: 
+```json
+                {
+                    "type": "TWLight",
+                    "name": "Office Lamp",
+                    "id": "xxx",
+                    "key": "xxx",
+                    "manufacturer": "Treatlife",
+                    "model": "Smart Light Bulb",
+                    "dpPower": 20,
+                    "dpBrightness": 22,
+                    "dpColorTemperature": 23,
+                    "minWhiteColor": 154,
+                    "maxWhiteColor": 370,
+                    "scaleBrightness": 1000,
+                    "scaleWhiteColor": 1000
+                }
+```
+
+Schema/DP's:
+```
+```
+
+
 ## RGBTW Light (Red, Green, Blue, Tunable White Light)
 
 
@@ -49,7 +87,6 @@ Tested by: [@iRayanKhan](https://Github.com/iRayanKhan)
 
 Link to buy: Amazon (removed)
 
-
 Capabilities:
 - [X] - Adaptive Lighting
 - [X] - Brightness
@@ -57,7 +94,6 @@ Capabilities:
 
 Config: 
 ```json
-
                 {
                     "name": "A Light",
                     "type": "RGBTWLight",
@@ -72,7 +108,6 @@ Config:
                     "dpColor": 24,
                     "colorFunction": "HSB"
                 }
-
 ```
 
 Schema/DP's:
@@ -97,7 +132,7 @@ Link to buy: [Amazon](https://www.amazon.com/Treatlife-Programmable-Outlet-Compa
 
 Capabilities:
 - [X] On/Off
-- [ ] Timers (Must be controlled from Tuya app)
+- [ ] Timers (Use Tuya app)
 
 Config: 
 ```json
