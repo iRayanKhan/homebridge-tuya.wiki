@@ -67,14 +67,14 @@ Jump to device type:
 
 Device Type: ```RGBTWLight```
 
-Plugin Version: ```1.4.0```
+Tested Plugin Version(s): ```(1.4.0 -> 2.0.1)
 
 Link to buy: x
 
 Working Capabilities:
-[X] - Color
-[X] - Brightness
-[X] - Adaptive Lighting
+- [X] - Color
+- [X] - Brightness
+- [X] - Adaptive Lighting
 
 Config: 
 
