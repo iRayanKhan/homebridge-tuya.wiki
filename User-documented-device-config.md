@@ -23,56 +23,56 @@ Jump to device type:
 
 
 
-## Air Conditioner:
+# Air Conditioner:
 
 
 
-## Air Purifier
+# Air Purifier
 
 
 
-## Convector
+# Convector
 
 
-## Dehumidifier
+# Dehumidifier
 
 
-## Dimmer
+# Dimmer
 
 
-## Fan
+# Fan
 
 
-## Fan v2
+# Fan v2
 
 
-## Garage
+# Garage
 
 
-## Heater
+# Heater
 
 
-## Lights
+# Lights
 
-# Simple Light (No Color)
-
-
-# TW Light (Tunable White Light)
+## Simple Light (No Color)
 
 
-# RGBTW Light (Red, Green, Blue, Tunable White Light)
+## TW Light (Tunable White Light)
 
 
-## Oil Diffuser
+## RGBTW Light (Red, Green, Blue, Tunable White Light)
 
 
-
-## Outlet
+# Oil Diffuser
 
 
 
-## Switch
+# Outlet
 
 
-## Thermostat
+
+# Switch
+
+
+# Thermostat
 
