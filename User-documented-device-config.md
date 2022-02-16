@@ -53,9 +53,14 @@ Jump to device type:
 
 
 ## Lights
-(Add light types here)
+
+# Simple Light (No Color)
 
 
+# TW Light (Tunable White Light)
+
+
+# RGBTW Light (Red, Green, Blue, Tunable White Light)
 
 
 ## Oil Diffuser
