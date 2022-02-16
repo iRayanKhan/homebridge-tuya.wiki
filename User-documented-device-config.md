@@ -15,7 +15,7 @@ Jump to device type:
    - RGBTWL
    - RGBW
    - RGB
-   - W
+   
 
 * Oil Diffuser
 * Outlet
@@ -61,6 +61,42 @@ Jump to device type:
 
 
 ## RGBTW Light (Red, Green, Blue, Tunable White Light)
+
+
+### Device Name: e16 ChangM Bulb
+
+Device Type: ```RGBTWLight```
+
+Plugin Version: ```1.4.0```
+
+Link to buy: x
+
+Working Capabilities:
+[*] - Color
+[*] - Brightness
+[*] - Adaptive Lighting
+
+Config: 
+
+```json
+
+                {
+                    "name": "A Light",
+                    "type": "RGBTWLight",
+                    "manufacturer": "Rayan Khan",
+                    "model": "OoogaBooga",
+                    "id": "xx",
+                    "key": "xx",
+                    "scaleBrightness": 1000,
+                    "dpPower": 20,
+                    "dpMode": 21,
+                    "dpBrightness": 22,
+                    "dpColor": 24,
+                    "colorFunction": "HSB"
+                }
+
+```
+
 
 
 # Oil Diffuser
