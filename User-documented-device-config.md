@@ -160,7 +160,6 @@ Capabilities:
 - [X] - Brightness
 - [X] - Color Temperature 
 
-
 Config:
 ```json
              {
@@ -209,6 +208,37 @@ Config:
                     "scaleBrightness": 1000,
                     "scaleWhiteColor": 1000
                 }
+```
+
+Schema/DP's:
+```
+```
+
+**Merkury Innovations A19 Smart Light - BW942**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@clarionite](https://github.com/clarionite)
+
+Link to buy: [WalMart](https://www.walmart.com/ip/Merkury-Innovations-A19-Smart-Light-Bulb-60W-Dimmable-White-LED-Requires-2-4GHz-WiFi-1-Pack/493986946)
+
+Capabilities: 
+- [X] - Adaptive Lighting
+- [X] - Brightness
+- [X] - Color Temperature 
+
+Config:
+```json
+
+             {
+                    "type": "TWLight",
+                    "name": "Merkury White Light",
+                    "id": "ab123c45cde6fgh789",
+                    "key": "111a22b3333cd444",
+                    "manufacturer": "Merkury BW924 Bulb",
+                    "model": "219605-MI-BW942"
+                }
+
 ```
 
 Schema/DP's:
