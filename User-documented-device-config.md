@@ -29,7 +29,7 @@ Tested by: [@benwtf](https://www.github.com/benwtf)
 
 Link to buy: [Amazon](https://www.amazon.com/Treatlife-Dimmer-Halogen-Incandescent-Outlets/dp/B08LPYXK6L/ref=sr_1_2_sspa)
 
-Working/non-working capabilities: On / off and dimming working. Timers and configuring dimming mode must be done from Tuya app.
+Capabilities: 
 - [X] On/Off
 - [X] Dimming
 - [ ] Timer (Use Tuya app)
@@ -131,7 +131,43 @@ Schema/DP's:
 # Fan
 
 
-# Fan v2
+## Fan v2
+
+
+## Fan Light
+
+**Aubric Smart WiFi Fan Switch**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@benwtf](https://github.com/benwtf)
+
+Link to buy: [Amazon](https://www.amazon.com/gp/product/B07Z948VY4)
+
+Capabilities: 
+- [X] Fan Control
+- [X] Light Control
+- [ ] Timer (Use Tuya app)
+- [ ] Beep/sound settings (Use Tuya app)
+
+Config: 
+```json
+
+                {
+                    "type": "Fanlight",
+                    "name": "Bedroom Ceiling Fan",
+                    "id": "xxx",
+                    "key": "xxx",
+                    "manufacturer": "Aubric",
+                    "model": "Smart WiFi Fan Switch",
+                    "useBrightness": "False",
+                    "maxSpeed": 3
+                }
+```
+
+Schema/DP's:
+```
+```
 
 
 # Garage
