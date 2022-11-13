@@ -183,6 +183,34 @@ Schema/DP's:
 
 ## TW Light (Tunable White Light)
 
+**MiBoxer / MiLight Tuya WL5 LightStrip Dimmer/Controller in TW Mode**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@chellmann](https://github.com/chellmann)
+
+Link to buy: [Amazon](https://www.amazon.de/s?k=miboxer+wl5)
+
+Config:
+```json
+{
+                    "type": "TWLight",
+                    "name": "XXXX",
+                    "id": "XXXX",
+                    "ip": "192.168.30.100",
+                    "key": "XXXX",
+                    "manufacturer": "MiBoxer",
+                    "model": "WL5",
+                    "dpPower": 20,
+                    "dpBrightness": 22,
+                    "dpColorTemperature": 23,
+                    "minWhiteColor": 188, //according to your LED Strip, Value in Mired - (1000000 / Kelvin)
+                    "maxWhiteColor": 454,
+                    "scaleBrightness": 1000,
+                    "scaleWhiteColor": 1000
+                }
+```
+
 **Merkury Innovations Dimmable 75W Equivalent Wi-Fi Smart Bulb, Color - BW904**
 
 Tested plugin version: ```2.0.1```
