@@ -278,6 +278,44 @@ Schema/DP's:
 ```
 ```
 
+**Arlec Grid Connect Smart 9.5W 806lm CCT ES Globe**
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@stoms12](https://github.com/stoms12)
+
+Link to buy: [Bunnings](https://www.bunnings.co.nz/arlec-grid-connect-smart-9-5w-806lm-cct-es-globe_p0119820)
+
+Capabilities: 
+- [X] - Adaptive Lighting
+- [X] - Brightness
+- [X] - Color Temperature 
+- [ ] - Timer (Use Tuya app)
+
+Config: 
+```json
+        {
+            "type": "TWLight",
+            "name": "XXXX",
+            "id": "XXXX",
+            "key": "XXXX",
+            "manufacturer": "Arlec",
+            "model": "GLD110HA",
+            "dpPower": 20,
+            "dpBrightness": 22,
+            "dpColorTemperature": 23,
+            "minWhiteColor": 153,
+            "maxWhiteColor": 413,
+            "scaleBrightness": 1000,
+            "scaleWhiteColor": 1000
+        }
+```
+
+Schema/DP's:
+```
+```
+
+
 **Merkury Innovations A19 Smart Light - BW942**
 
 Tested plugin version: ```2.0.1```
