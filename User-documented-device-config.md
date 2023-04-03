@@ -386,6 +386,48 @@ Schema/DP's:
 ```
 ```
 
+**Feit Smart WiFi Bulb** 
+
+Tested plugin version: ```2.0.1```
+
+Tested by: [@dropbeardevs](https://github.com/dropbeardevs)
+
+Link to buy: [Costco](https://www.costco.com/feit-electric-wi-fi-smart-bulbs%2c-4-pack.product.100417461.html)
+
+Capabilities:
+- [X] - Adaptive Lighting
+- [X] - Brightness
+- [X] - Color Temperature
+- [X] - Color
+
+
+Config: 
+```json
+                {
+                    "type": "RGBTWLight",
+                    "name": "xx",
+                    "id": "xx",
+                    "key": "xx",
+                    "manufacturer": "Feit",
+                    "model": "Smart WiFi Bulb",
+                    "dpPower": 20,
+                    "dpBrightness": 22,
+                    "dpColorTemperature": 23,
+                    "minWhiteColor": 140,
+                    "maxWhiteColor": 400,
+                    "dpMode": 21,
+                    "dpColor": 24,
+                    "colorFunction": "HSB",
+                    "scaleBrightness": 1000,
+                    "scaleWhiteColor": 1000
+                }
+
+
+```
+
+Schema/DP's:
+```
+```
 
 
 # Oil Diffuser
