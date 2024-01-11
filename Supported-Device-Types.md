@@ -22,6 +22,7 @@ If you are looking for verified configurations for your specific device, please 
 |Simple Blinds2|`SimpleBlinds2`<sup>[11](#simple-blinds)</sup>|Smart blinds and smart switches that control blinds(Use if simple Blinds (1) doesn't work for you. <small>([instructions](#simple-blinds))</small>|
 |Smart Plug w/ White and Color Lights|`RGBTWOutlet`<sup>[12](#outlets-with-white-and-color-lights)</sup>|Smart plugs that have controllable RGBTW LEDs <small>([instructions](#outlets-with-white-and-color-lights))</small>|
 |Smart Fan Regulator|`SimpleFanAccessory`<sup>[more](#smart-fan-regulators-and-accessories)</sup>|Smart Fan Regulators that have controllable Speeds <small>([instructions](#smart-fan-regulators-and-accessories))</small>|
+|Smart Fan with Light|`SimpleFanLightAccessory`<sup>[more](#smart-fan-with-light)</sup>|Smart Fan devices that have controllable Speeds, Directions and a built-in Light<small>([instructions](#smart-fan-with-light))</small>|
 
 
 
@@ -507,5 +508,32 @@ There are two kinds of regulator devices: (1) the most common ones use 3 speed c
     /* Override the default datapoint identifier of rotation speed */
     "dpRotationSpeed": "2"
 
+}
+```
+
+### Smart Fan with Light
+These are accessories that may act as a regulator switch or an inbuilt regulator to your ceiling fan. Most common options available on these devices are an on/off switch and speed controls generally controlled through two buttons one speed at a time in each direction, up and down. 
+
+There are multiple kinds of devices with different speed, and light controls.
+
+```json5
+{
+    "type": "FanLight",
+    "name": "My Fan with Light",
+    "id": "032000123456789abcde",
+    "key": "0123456789abcdef",
+    "manufacturer": "Hunter Pacific International",
+    "model": "Polar v2 Fan",
+
+    "dpLight": 20,
+    "useBrightness": true,
+    "dpBrightness": 22,
+    "minBrightness": 1,
+    "scaleBrightness": 9,
+            
+    "dpActive": 60,
+    "dpRotationSpeed": 62,
+    "maxSpeed": 9,
+    "dpRotationDirection": 63
 }
 ```
