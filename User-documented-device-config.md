@@ -347,6 +347,44 @@ Schema/DP's:
 ```
 ```
 
+**Ledvance Smart+ SUN@Home LED Recessed Spotlight / Downlight**
+
+Tested plugin version: `3.1.1`
+
+Tested by: [@whatUwant](https://github.com/whatUwant)
+
+Link to buy: [Amazon](https://www.amazon.de/dp/B09B7L5NCX)
+
+Capabilities: 
+- [X] - Adaptive Lighting
+- [X] - Brightness
+- [X] - Color Temperature 
+
+Config:
+```json
+{
+  "type": "TWLight",
+  "name": "Ledvance SUN@Home Downlight",
+  "id": "ID_HERE",
+  "key": "KEY_HERE",
+  "manufacturer": "Ledvance",
+  "model": "LDV S@H DL 120",
+  "dpPower": 20,
+  "dpBrightness": 22,
+  "dpColorTemperature": 23,
+  "minBrightness": 1,
+  "scaleBrightness": 1000,
+  "minWhiteColor": 200,
+  "maxWhiteColor": 454,
+  "scaleWhiteColor": 1000,
+  "version": "3.3"
+}
+```
+
+Schema/DP's:
+```
+```
+
 
 ## RGBTW Light (Red, Green, Blue, Tunable White Light)
 
